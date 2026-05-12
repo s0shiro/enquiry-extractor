@@ -14,6 +14,15 @@ raw email text  ──►  extract_enquiry()  ──►  EnquiryExtraction
 
 ---
 
+## Getting Started
+
+First, clone the repository to your local machine:
+
+```bash
+git clone https://github.com/s0shiro/enquiry-extractor.git
+cd enquiry-extractor
+```
+
 ## Prerequisites
 
 - **Python 3.10 or newer** — check with `python3 --version`
